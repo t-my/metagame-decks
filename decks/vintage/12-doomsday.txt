@@ -1,0 +1,41 @@
+1 Ancestral Recall
+1 Black Lotus
+1 Undercity Sewers
+4 Street Wraith
+2 Scalding Tarn
+1 Daze
+4 Ponder
+1 Dig Through Time
+2 Polluted Delta
+1 Duress
+1 Necropotence
+3 Flusterstorm
+1 Mental Misstep
+1 Gush
+1 Gitaxian Probe
+4 Force of Will
+1 Island
+2 Misty Rainforest
+1 Mox Jet
+1 Mox Sapphire
+2 Flooded Strand
+4 Doomsday
+1 Demonic Tutor
+1 Demonic Consultation
+4 Dark Ritual
+2 Thassa's Oracle
+1 Time Walk
+1 Chain of Vapor
+4 Underground Sea
+1 Vampiric Tutor
+1 Brainstorm
+1 Treasure Cruise
+1 Force of Negation
+2 Flow State
+
+4 Leyline of the Void
+4 Fatal Push
+2 Murktide Regent
+1 The Tabernacle at Pendrell Vale
+3 Steel Sabotage
+1 Mindbreak Trap

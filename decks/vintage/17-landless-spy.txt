@@ -1,0 +1,37 @@
+4 Balustrade Spy
+4 Narcomoeba
+4 Undercity Informer
+1 Boggart Trawler
+1 Thassa's Oracle
+4 Chrome Mox
+1 Black Lotus
+1 Goblin Charbelcher
+1 Grim Monolith
+1 Lotus Petal
+1 Mana Crypt
+1 Mana Vault
+1 Mox Emerald
+1 Mox Jet
+1 Mox Pearl
+1 Mox Ruby
+1 Mox Sapphire
+1 Sol Ring
+1 The Fantasticar
+4 Dark Ritual
+4 Fell the Profane
+4 Force of Will
+4 Pact of Negation
+4 Sink into Stupor
+1 Ancestral Recall
+4 Beseech the Mirror
+1 Cabal Therapy
+1 Demonic Tutor
+1 Dread Return
+1 Tinker
+
+3 Goblin Charbelcher
+4 Leyline of the Void
+4 The One Ring
+2 Council of Reeds
+1 Helm of Obedience
+1 Necropotence

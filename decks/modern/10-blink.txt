@@ -1,32 +1,37 @@
-1 Boggart Trawler
-1 Consign to Memory
-2 Plains
-3 Ephemerate
-4 Fatal Push
-3 Flickerwisp
-4 Phelia, Exuberant Shepherd
-4 Marsh Flats
-1 Meticulous Archive
-1 Orcish Bowmasters
-4 Overlord of the Balemurk
-1 Hallowed Fountain
-4 Quantum Riddler
-1 Shadowy Backstreet
-4 Solitude
-2 Godless Shrine
-2 Teferi, Time Raveler
 4 Flooded Strand
-1 Undercity Sewers
-2 Emperor of Bones
-4 Witch Enchanter
-1 Polluted Delta
-1 Swamp
-4 Thoughtseize
-1 Watery Grave
-
-3 Consign to Memory
-2 Ashiok, Dream Render
-2 Clarion Conqueror
-3 High Noon
-2 Mystical Dispute
+3 Hallowed Fountain
+3 Plains
+2 Meticulous Archive
+2 Misty Rainforest
+1 Eiganjo, Seat of the Empire
+1 Island
+1 Otawara, Soaring City
+1 Gemstone Caverns
+1 Theorist's Sanctum
+4 Solitude
+4 Phelia, Exuberant Shepherd
+4 Quantum Riddler
+3 Subtlety
+2 Witch Enchanter
+2 Aang, Swift Savior
+1 Hydroelectric Specimen
+4 Ephemerate
+4 Consign to Memory
 3 Wrath of the Skies
+2 Teferi, Time Raveler
+2 Spell Snare
+2 March of Otherworldly Light
+2 Sink into Stupor
+1 The Theorist, Jace Beleren
+1 Touch the Spirit Realm
+1 Erode
+
+1 Erode
+2 Surgical Extraction
+1 Hurkyl's Recall
+2 Force of Negation
+2 Harbinger of the Seas
+2 Clarion Conqueror
+2 Mystical Dispute
+2 Chalice of the Void
+1 Wan Shi Tong, Librarian

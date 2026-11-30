@@ -1,0 +1,49 @@
+1 Gitaxian Probe
+1 Demonic Tutor
+1 Spell Pierce
+1 Pyroblast
+1 Mental Misstep
+1 Kolaghan's Command
+1 Brainstorm
+1 Ancestral Recall
+1 Mox Ruby
+1 Mox Sapphire
+1 Null Rod
+1 Thoughtseize
+1 Mox Jet
+1 Timetwister
+1 Nihil Spellbomb
+1 Time Walk
+1 Black Lotus
+1 Wheel of Fortune
+2 Fatal Push
+2 Lorien Revealed
+3 Force of Negation
+3 Flow State
+4 Force of Will
+2 Bilbo, Thief in the Night
+4 Psychic Frog
+4 Orcish Bowmasters
+1 Undercity Sewers
+1 Strip Mine
+1 Scalding Tarn
+1 Polluted Delta
+1 Badlands
+1 Urza's Saga
+2 Bloodstained Mire
+3 Underground Sea
+3 Volcanic Island
+4 Wasteland
+
+1 The Tabernacle at Pendrell Vale
+1 Lurrus of the Dream-Den
+2 Consign to Memory
+2 Meltdown
+1 Annul
+1 Grafdigger's Cage
+1 Mire in Misery
+1 Redirect Lightning
+1 Sheoldred's Edict
+1 Strategic Betrayal
+2 Pyroblast
+1 Nihil Spellbomb

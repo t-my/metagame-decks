@@ -1,0 +1,29 @@
+5 Mountain
+4 Barbarian Ring
+3 Arena of Glory
+2 Wooded Foothills
+2 Arid Mesa
+2 Bloodstained Mire
+1 Elegant Parlor
+3 Shard Volley
+4 Lightning Bolt
+4 Rift Bolt
+4 Skewer the Critics
+4 Lava Spike
+4 Boltwave
+4 Seal of Fire
+1 Ragavan, Nimble Pilferer
+2 Eidolon of the Great Revel
+3 Chandra's Incinerator
+4 Monastery Swiftspear
+4 Goblin Guide
+1 Raucous Theater
+
+2 Roiling Vortex
+2 Damping Sphere
+2 Searing Blaze
+3 Smash to Smithereens
+2 Searing Blood
+2 Soul-Guide Lantern
+1 Obsidian Charmaw
+1 Pyroclasm

@@ -1,33 +1,32 @@
-4 Brainstorm
-4 Flooded Strand
-1 Force of Negation
-4 Force of Will
-1 Island
-4 Leyline Binding
-1 Meticulous Archive
-4 Misty Rainforest
-3 Murktide Regent
-2 Phelia, Exuberant Shepherd
-1 Plains
-1 Polluted Delta
+1 Prismatic Ending
+1 Consign to Memory
+4 Daze
 4 Ponder
-4 Quantum Riddler
-1 Savannah
-1 Spell Snare
 4 Swords to Plowshares
+4 Stifle
+4 Brainstorm
+4 Force of Will
+1 Snapcaster Mage
+1 Murktide Regent
 4 Tamiyo, Inquisitive Student
-1 Teferi, Time Raveler
-2 Tropical Island
-3 Tundra
-4 Up the Beanstalk
-1 Volcanic Island
-1 Xander's Lounge
+4 Phelia, Exuberant Shepherd
+4 Quantum Riddler
+1 Scalding Tarn
+1 Mystic Sanctuary
+1 Meticulous Archive
+1 Karakas
+1 Plains
+2 Polluted Delta
+2 Tundra
+3 Island
+4 Wasteland
+4 Flooded Strand
 
-3 Carpet of Flowers
-3 Consign to Memory
-2 Containment Priest
-1 Damping Sphere
-1 Hydroblast
-2 Pyroblast
-1 Surgical Extraction
+2 Spell Snare
+2 Winter Moon
+1 Celestial Purge
+2 Force of Negation
+3 Lavinia, Azorius Renegade
+2 Surgical Extraction
 2 Wrath of the Skies
+1 Prismatic Ending

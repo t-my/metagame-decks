@@ -1,0 +1,47 @@
+4 Orcish Bowmasters
+4 Psychic Frog
+1 Snapcaster Mage
+1 Black Lotus
+1 Mishra's Bauble
+1 Mox Jet
+1 Mox Sapphire
+1 Null Rod
+4 Force of Will
+3 Force of Negation
+2 Fatal Push
+2 Spell Pierce
+1 Ancestral Recall
+1 Brainstorm
+1 Commandeer
+1 Dig Through Time
+1 Mental Misstep
+1 Vampiric Tutor
+4 Lorien Revealed
+1 Demonic Tutor
+1 Feed the Swarm
+1 Gitaxian Probe
+1 Stock Up
+1 Time Walk
+1 Timetwister
+1 Treasure Cruise
+1 Urza's Saga
+4 Polluted Delta
+4 Underground Sea
+4 Wasteland
+1 Island
+1 Strip Mine
+1 Swamp
+1 Undercity Sewers
+1 Verdant Catacombs
+
+1 Null Rod
+1 Fatal Push
+1 Lurrus of the Dream-Den
+3 Nihil Spellbomb
+2 Grafdigger's Cage
+2 Mystical Dispute
+1 Dauthi Voidwalker
+1 Ray of Enfeeblement
+1 Sheoldred's Edict
+1 The Tabernacle at Pendrell Vale
+1 Virtue's Ruin

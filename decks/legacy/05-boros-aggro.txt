@@ -1,32 +1,29 @@
-4 Ajani, Nacatl Pariah
 4 Amped Raptor
-2 Windswept Heath
-1 Elegant Parlor
-4 Wasteland
-4 Swords to Plowshares
 4 Guide of Souls
-2 Plateau
-1 Plains
-2 Lavinia, Azorius Renegade
 1 Mountain
-2 Marsh Flats
-2 Lazotep Quarry
 4 Ocelot Pride
-2 Karakas
+2 Thalia, Guardian of Thraben
 2 Hexing Squelcher
-4 Sand Scout
-2 Static Prison
-2 Goblin Bombardment
-2 Tundra
+2 Plains
+3 Sand Scout
+2 Flooded Strand
+3 Static Prison
+2 Sunbaked Canyon
+1 Elegant Parlor
 4 Voice of Victory
-1 Flooded Strand
+4 Wasteland
 4 Arid Mesa
+2 Plateau
+4 Ajani, Nacatl Pariah
+4 Swords to Plowshares
+2 Lazotep Quarry
+2 Goblin Bombardment
+2 Marsh Flats
+2 Karakas
 
-3 Surgical Extraction
-1 Red Elemental Blast
+2 Pyroblast
 3 Deafening Silence
-3 Dress Down
-1 Jegantha, the Wellspring
-1 Pyroblast
-2 Celestial Purge
-1 Abrade
+2 Price of Progress
+2 Containment Priest
+2 Disruptor Flute
+4 Leyline of the Void

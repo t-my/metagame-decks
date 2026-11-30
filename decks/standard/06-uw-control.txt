@@ -1,0 +1,34 @@
+3 Island
+2 Plains
+4 Deserted Beach
+4 Floodfarm Verge
+4 Hallowed Fountain
+3 Meticulous Archive
+3 Petrified Hamlet
+2 Theorist's Sanctum
+1 Captain Marvel, Earth's Protector
+4 The Theorist, Jace Beleren
+4 Seam Rip
+1 Pinnacle Starcage
+4 Day of Judgment
+1 Erode
+1 Spell Snare
+4 Consult the Star Charts
+4 Countersculpt
+4 Get Lost
+3 No More Lies
+1 Twinned Vision
+3 Jace's Machinations
+
+1 Captain Marvel, Earth's Protector
+1 Erode
+1 Spell Snare
+1 Annul
+1 Rest in Peace
+1 Negate
+1 Flashfreeze
+1 Authority of the Consuls
+3 Doorkeeper Thrull
+2 Sphinx of False Conclusions
+1 Emeritus of Ideation
+1 Ultima

@@ -1,33 +1,31 @@
-4 Badgermole Cub
-4 Graveyard Trespasser
-3 Sheoldred, the Apocalypse
-4 Fatal Push
-3 Abrupt Decay
-2 Bitter Triumph
-1 Tear Asunder
-4 Thoughtseize
-2 Culling Ritual
-1 Duress
-4 Unholy Annex/Ritual Chamber
-3 Professor Dellian Fel
 4 Blooming Marsh
-4 Llanowar Wastes
 4 Mutavault
-4 Overgrown Tomb
-2 Restless Cottage
-2 Swamp
 1 Boseiju, Who Endures
 1 Castle Locthwain
+4 Graveyard Trespasser
+4 Fatal Push
+2 Swamp
+4 Thoughtseize
+4 Llanowar Wastes
+2 Duress
+3 Sheoldred, the Apocalypse
 1 Forest
 1 Takenuma, Abandoned Mire
+4 Overgrown Tomb
 1 Urborg, Tomb of Yawgmoth
+3 Professor Dellian Fel
+4 Unholy Annex/Ritual Chamber
+2 Culling Ritual
+2 Bitter Triumph
+2 Restless Cottage
+4 Badgermole Cub
+3 Abrupt Decay
 
-3 Duress
+2 Duress
+1 Professor Dellian Fel
+1 Culling Ritual
+3 Extinction Event
 3 Strategic Betrayal
-2 Invoke Despair
-2 Unlicensed Hearse
-1 Carnivorous Cultivator
-1 Emeritus of Abundance
-1 Extinction Event
-1 Glissa Sunslayer
-1 Go Blank
+1 Tear Asunder
+2 Ashiok, Dream Render
+2 Liliana of the Veil

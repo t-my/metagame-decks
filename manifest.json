@@ -1,5 +1,5 @@
 {
-  "updated" : "2026-11-23",
+  "updated" : "2026-11-30",
   "formats" : [ {
     "id" : "commander",
     "name" : "Commander",
@@ -218,167 +218,167 @@
     }, {
       "file" : "02-uwx-control.txt",
       "name" : "Uwx Control",
-      "card" : "Brainstorm"
+      "card" : "Daze"
     }, {
       "file" : "03-lands.txt",
       "name" : "Lands",
-      "card" : "Mox Diamond"
+      "card" : "Exploration"
     }, {
-      "file" : "04-welder-cam.txt",
-      "name" : "Welder Cam",
-      "card" : "Emry, Lurker of the Loch"
-    }, {
-      "file" : "05-boros-aggro.txt",
-      "name" : "Boros Aggro",
-      "card" : "Ajani, Nacatl Pariah"
-    }, {
-      "file" : "06-cloudpost-tron-ramp.txt",
-      "name" : "Cloudpost Tron Ramp",
-      "card" : "Urza's Tower"
-    }, {
-      "file" : "07-doomsday.txt",
+      "file" : "04-doomsday.txt",
       "name" : "Doomsday",
       "card" : "Polluted Delta"
     }, {
+      "file" : "05-boros-aggro.txt",
+      "name" : "Boros Aggro",
+      "card" : "Amped Raptor"
+    }, {
+      "file" : "06-show-and-tell.txt",
+      "name" : "Show And Tell",
+      "card" : "Atraxa, Grand Unifier"
+    }, {
+      "file" : "07-reanimator.txt",
+      "name" : "Reanimator",
+      "card" : "Unmask"
+    }, {
       "file" : "08-eldrazi-aggro.txt",
       "name" : "Eldrazi Aggro",
-      "card" : "Ancient Tomb"
+      "card" : "Lotus Petal"
     }, {
-      "file" : "09-ur-tempo.txt",
-      "name" : "Ur Tempo",
-      "card" : "Brainstorm"
+      "file" : "09-welder-cam.txt",
+      "name" : "Welder Cam",
+      "card" : "Goblin Engineer"
     }, {
       "file" : "10-dimir-tempo.txt",
       "name" : "Dimir Tempo",
-      "card" : "Ornithopter"
-    }, {
-      "file" : "11-show-and-tell.txt",
-      "name" : "Show And Tell",
-      "card" : "Scalding Tarn"
-    }, {
-      "file" : "12-aluren.txt",
-      "name" : "Aluren",
-      "card" : "Acererak the Archlich"
-    }, {
-      "file" : "13-elves.txt",
-      "name" : "Elves",
-      "card" : "Badgermole Cub"
-    }, {
-      "file" : "14-storm.txt",
-      "name" : "Storm",
-      "card" : "Lion's Eye Diamond"
-    }, {
-      "file" : "15-mystic-forge.txt",
-      "name" : "Mystic Forge",
-      "card" : "Urza's Workshop"
-    }, {
-      "file" : "16-reanimator.txt",
-      "name" : "Reanimator",
-      "card" : "Atraxa, Grand Unifier"
-    }, {
-      "file" : "17-death-taxes.txt",
-      "name" : "Death Taxes",
       "card" : "Wasteland"
     }, {
-      "file" : "18-artifacts-blue.txt",
-      "name" : "Artifacts Blue",
-      "card" : "Thought Monitor"
+      "file" : "11-mystic-forge.txt",
+      "name" : "Mystic Forge",
+      "card" : "Ancient Tomb"
     }, {
-      "file" : "19-mardu-aggro.txt",
-      "name" : "Mardu Aggro",
-      "card" : "Orcish Bowmasters"
+      "file" : "12-elves.txt",
+      "name" : "Elves",
+      "card" : "Wirewood Symbiote"
     }, {
-      "file" : "20-initiative-stompy.txt",
-      "name" : "Initiative Stompy",
-      "card" : "Cavern of Souls"
-    }, {
-      "file" : "21-bant-control.txt",
-      "name" : "Bant Control",
+      "file" : "13-aluren.txt",
+      "name" : "Aluren",
       "card" : "Misty Rainforest"
     }, {
-      "file" : "22-maverick.txt",
+      "file" : "14-death-taxes.txt",
+      "name" : "Death Taxes",
+      "card" : "Swords to Plowshares"
+    }, {
+      "file" : "15-ur-tempo.txt",
+      "name" : "Ur Tempo",
+      "card" : "Brainstorm"
+    }, {
+      "file" : "16-storm.txt",
+      "name" : "Storm",
+      "card" : "Urza's Saga"
+    }, {
+      "file" : "17-mardu-aggro.txt",
+      "name" : "Mardu Aggro",
+      "card" : "Arid Mesa"
+    }, {
+      "file" : "18-initiative-stompy.txt",
+      "name" : "Initiative Stompy",
+      "card" : "Anointed Peacekeeper"
+    }, {
+      "file" : "19-maverick.txt",
       "name" : "Maverick",
-      "card" : "Mox Diamond"
+      "card" : "Verdant Catacombs"
     }, {
-      "file" : "23-dark-depths.txt",
+      "file" : "20-artifacts-blue.txt",
+      "name" : "Artifacts Blue",
+      "card" : "Emry, Lurker of the Loch"
+    }, {
+      "file" : "21-dragon-stompy.txt",
+      "name" : "Dragon Stompy",
+      "card" : "Fable of the Mirror-Breaker"
+    }, {
+      "file" : "22-cloudpost-tron-ramp.txt",
+      "name" : "Cloudpost Tron Ramp",
+      "card" : "Giant's Boulder"
+    }, {
+      "file" : "23-bant-control.txt",
+      "name" : "Bant Control",
+      "card" : "Up the Beanstalk"
+    }, {
+      "file" : "24-dark-depths.txt",
       "name" : "Dark Depths",
-      "card" : "Crop Rotation"
+      "card" : "Green Sun's Zenith"
     }, {
-      "file" : "24-dredge.txt",
-      "name" : "Dredge",
-      "card" : "Golgari Grave-Troll"
-    }, {
-      "file" : "25-oops-all-spells.txt",
-      "name" : "Oops All Spells",
-      "card" : "Agadeem's Awakening"
+      "file" : "25-cephalid-breakfast.txt",
+      "name" : "Cephalid Breakfast",
+      "card" : "Brainstorm"
     } ]
   }, {
     "id" : "modern",
     "name" : "Modern",
     "decks" : [ {
-      "file" : "01-broodscale-bloodchief.txt",
+      "file" : "01-rakdos-aggro.txt",
+      "name" : "Rakdos Aggro",
+      "card" : "Detective's Phoenix"
+    }, {
+      "file" : "02-boros-aggro.txt",
+      "name" : "Boros Aggro",
+      "card" : "Ocelot Pride"
+    }, {
+      "file" : "03-broodscale-bloodchief.txt",
       "name" : "Broodscale Bloodchief",
       "card" : "Basking Broodscale"
     }, {
-      "file" : "02-rakdos-aggro.txt",
-      "name" : "Rakdos Aggro",
-      "card" : "Moonshadow"
-    }, {
-      "file" : "03-uw-control.txt",
-      "name" : "Uw Control",
-      "card" : "Day's Undoing"
-    }, {
-      "file" : "04-boros-aggro.txt",
-      "name" : "Boros Aggro",
-      "card" : "Ajani, Nacatl Pariah"
-    }, {
-      "file" : "05-affinity.txt",
+      "file" : "04-affinity.txt",
       "name" : "Affinity",
-      "card" : "Castle Doom"
+      "card" : "Kappa Cannoneer"
     }, {
-      "file" : "06-ur-aggro.txt",
+      "file" : "05-ur-aggro.txt",
       "name" : "Ur Aggro",
-      "card" : "Mishra's Bauble"
+      "card" : "Scalding Tarn"
+    }, {
+      "file" : "06-uw-control.txt",
+      "name" : "Uw Control",
+      "card" : "Narset, Parter of Veils"
     }, {
       "file" : "07-urzatron.txt",
       "name" : "Urzatron",
-      "card" : "Thought-Knot Seer"
+      "card" : "Devourer of Destiny"
     }, {
       "file" : "08-amulet-titan.txt",
       "name" : "Amulet Titan",
-      "card" : "Gruul Turf"
+      "card" : "Arboreal Grazer"
     }, {
-      "file" : "09-creatures-toolbox.txt",
-      "name" : "Creatures Toolbox",
-      "card" : "Verdant Catacombs"
-    }, {
-      "file" : "10-blink.txt",
-      "name" : "Blink",
-      "card" : "Fatal Push"
-    }, {
-      "file" : "11-4-5c-aggro.txt",
-      "name" : "4 5c Aggro",
-      "card" : "Territorial Kavu"
-    }, {
-      "file" : "12-jeskai-aggro.txt",
-      "name" : "Jeskai Aggro",
-      "card" : "Solitude"
-    }, {
-      "file" : "13-ruby-storm.txt",
+      "file" : "09-ruby-storm.txt",
       "name" : "Ruby Storm",
       "card" : "Pyretic Ritual"
     }, {
-      "file" : "14-instant-reanimator.txt",
+      "file" : "10-blink.txt",
+      "name" : "Blink",
+      "card" : "Flooded Strand"
+    }, {
+      "file" : "11-jeskai-aggro.txt",
+      "name" : "Jeskai Aggro",
+      "card" : "Galvanic Discharge"
+    }, {
+      "file" : "12-instant-reanimator.txt",
       "name" : "Instant Reanimator",
-      "card" : "Ephemerate"
+      "card" : "Atraxa, Grand Unifier"
+    }, {
+      "file" : "13-creatures-toolbox.txt",
+      "name" : "Creatures Toolbox",
+      "card" : "Verdant Catacombs"
+    }, {
+      "file" : "14-living-end.txt",
+      "name" : "Living End",
+      "card" : "Curator of Mysteries"
     }, {
       "file" : "15-reanimator.txt",
       "name" : "Reanimator",
       "card" : "Abhorrent Oculus"
     }, {
-      "file" : "16-living-end.txt",
-      "name" : "Living End",
-      "card" : "Wistfulness"
+      "file" : "16-4-5c-aggro.txt",
+      "name" : "4 5c Aggro",
+      "card" : "Ragavan, Nimble Pilferer"
     }, {
       "file" : "17-dimir-control.txt",
       "name" : "Dimir Control",
@@ -388,137 +388,137 @@
       "name" : "Allosaurus Combo",
       "card" : "Allosaurus Rider"
     }, {
-      "file" : "19-landless.txt",
-      "name" : "Landless",
-      "card" : "Preordain"
+      "file" : "19-eldrazi-ramp.txt",
+      "name" : "Eldrazi Ramp",
+      "card" : "Through the Breach"
     }, {
-      "file" : "20-boros-ponza.txt",
-      "name" : "Boros Ponza",
+      "file" : "20-esper-control.txt",
+      "name" : "Esper Control",
+      "card" : "Relic of Progenitus"
+    }, {
+      "file" : "21-landless.txt",
+      "name" : "Landless",
+      "card" : "Tameshi, Reality Architect"
+    }, {
+      "file" : "22-red-deck-wins.txt",
+      "name" : "Red Deck Wins",
+      "card" : "Barbarian Ring"
+    }, {
+      "file" : "23-cosmogoyf.txt",
+      "name" : "Cosmogoyf",
+      "card" : "Gemstone Mine"
+    }, {
+      "file" : "24-copycat.txt",
+      "name" : "Copycat",
       "card" : "Solitude"
     }, {
-      "file" : "21-eldrazi-ramp.txt",
-      "name" : "Eldrazi Ramp",
-      "card" : "Eldrazi Temple"
-    }, {
-      "file" : "22-mono-black-aggro.txt",
-      "name" : "Mono Black Aggro",
-      "card" : "Kozilek's Command"
-    }, {
-      "file" : "23-weenie-white.txt",
-      "name" : "Weenie White",
-      "card" : "Aven Interrupter"
-    }, {
-      "file" : "24-grixis-control.txt",
-      "name" : "Grixis Control",
-      "card" : "Scalding Tarn"
-    }, {
-      "file" : "25-esper-control.txt",
-      "name" : "Esper Control",
-      "card" : "Thoughtseize"
+      "file" : "25-mono-black-control.txt",
+      "name" : "Mono Black Control",
+      "card" : "Boggart Trawler"
     } ]
   }, {
     "id" : "pauper",
     "name" : "Pauper",
     "decks" : [ {
-      "file" : "01-affinity.txt",
-      "name" : "Affinity",
-      "card" : "Ichor Wellspring"
-    }, {
-      "file" : "02-burn.txt",
-      "name" : "Burn",
-      "card" : "Fiery Temper"
-    }, {
-      "file" : "03-dimir-control.txt",
+      "file" : "01-dimir-control.txt",
       "name" : "Dimir Control",
-      "card" : "Baleful Strix"
+      "card" : "Contaminated Aquifer"
+    }, {
+      "file" : "02-affinity.txt",
+      "name" : "Affinity",
+      "card" : "Glint Hawk"
+    }, {
+      "file" : "03-burn.txt",
+      "name" : "Burn",
+      "card" : "Guttersnipe"
     }, {
       "file" : "04-balustrade-spy.txt",
       "name" : "Balustrade Spy",
       "card" : "Balustrade Spy"
     }, {
-      "file" : "05-red-deck-wins.txt",
+      "file" : "05-boros-aggro.txt",
+      "name" : "Boros Aggro",
+      "card" : "Ragged Short Spear"
+    }, {
+      "file" : "06-red-deck-wins.txt",
       "name" : "Red Deck Wins",
       "card" : "Burning-Tree Emissary"
     }, {
-      "file" : "06-boros-aggro.txt",
-      "name" : "Boros Aggro",
-      "card" : "Galvanic Blast"
+      "file" : "07-weenie-white.txt",
+      "name" : "Weenie White",
+      "card" : "Ornithopter"
     }, {
-      "file" : "07-urzatron.txt",
+      "file" : "08-urzatron.txt",
       "name" : "Urzatron",
-      "card" : "Urza's Tower"
+      "card" : "Urza's Power Plant"
     }, {
-      "file" : "08-elves.txt",
+      "file" : "09-mono-blue-aggro.txt",
+      "name" : "Mono Blue Aggro",
+      "card" : "Mutagenic Growth"
+    }, {
+      "file" : "10-elves.txt",
       "name" : "Elves",
       "card" : "Avenging Hunter"
     }, {
-      "file" : "09-weenie-white.txt",
-      "name" : "Weenie White",
-      "card" : "Magitek Infantry"
-    }, {
-      "file" : "10-gruul-aggro.txt",
+      "file" : "11-gruul-aggro.txt",
       "name" : "Gruul Aggro",
-      "card" : "Avenging Hunter"
+      "card" : "Adventuring Gear"
     }, {
-      "file" : "11-aura-aggro.txt",
-      "name" : "Aura Aggro",
-      "card" : "Gladecover Scout"
-    }, {
-      "file" : "12-rg-ruby-storm.txt",
-      "name" : "Rg Ruby Storm",
-      "card" : "Manamorphose"
-    }, {
-      "file" : "13-mono-blue-aggro.txt",
-      "name" : "Mono Blue Aggro",
-      "card" : "Brainstorm"
-    }, {
-      "file" : "14-golgari-jund-garden.txt",
-      "name" : "Golgari Jund Garden",
-      "card" : "Lembas"
-    }, {
-      "file" : "15-ephemerate.txt",
+      "file" : "12-ephemerate.txt",
       "name" : "Ephemerate",
-      "card" : "Augur of Bolas"
+      "card" : "Baleful Strix"
     }, {
-      "file" : "16-mono-blue-terror.txt",
+      "file" : "13-golgari-jund-garden.txt",
+      "name" : "Golgari Jund Garden",
+      "card" : "Nutrient Block"
+    }, {
+      "file" : "14-rg-ruby-storm.txt",
+      "name" : "Rg Ruby Storm",
+      "card" : "Goblin Anarchomancer"
+    }, {
+      "file" : "15-aura-aggro.txt",
+      "name" : "Aura Aggro",
+      "card" : "Slippery Bogle"
+    }, {
+      "file" : "16-orzhov-aggro.txt",
+      "name" : "Orzhov Aggro",
+      "card" : "Glint Hawk"
+    }, {
+      "file" : "17-mono-blue-terror.txt",
       "name" : "Mono Blue Terror",
       "card" : "Tolarian Terror"
     }, {
-      "file" : "17-gates.txt",
-      "name" : "Gates",
-      "card" : "Sacred Cat"
-    }, {
-      "file" : "18-ur-control.txt",
-      "name" : "Ur Control",
-      "card" : "Augur of Bolas"
-    }, {
-      "file" : "19-turbo-fog.txt",
+      "file" : "18-turbo-fog.txt",
       "name" : "Turbo Fog",
-      "card" : "Black Dragon Gate"
+      "card" : "Arcane Denial"
     }, {
-      "file" : "20-mono-black-aggro.txt",
-      "name" : "Mono Black Aggro",
-      "card" : "Carrion Feeder"
-    }, {
-      "file" : "21-tireless-tribe.txt",
+      "file" : "19-tireless-tribe.txt",
       "name" : "Tireless Tribe",
       "card" : "Aurora Eidolon"
     }, {
-      "file" : "22-jund.txt",
+      "file" : "20-mono-black-aggro.txt",
+      "name" : "Mono Black Aggro",
+      "card" : "Bloodthrone Vampire"
+    }, {
+      "file" : "21-gates.txt",
+      "name" : "Gates",
+      "card" : "Melded Moxite"
+    }, {
+      "file" : "22-ur-control.txt",
+      "name" : "Ur Control",
+      "card" : "Counterspell"
+    }, {
+      "file" : "23-reanimator.txt",
+      "name" : "Reanimator",
+      "card" : "Dread Return"
+    }, {
+      "file" : "24-jund.txt",
       "name" : "Jund",
-      "card" : "Refurbished Familiar"
+      "card" : "Baleful Strix"
     }, {
-      "file" : "23-zoo.txt",
-      "name" : "Zoo",
-      "card" : "Ragged Short Spear"
-    }, {
-      "file" : "24-rakdos-aggro.txt",
-      "name" : "Rakdos Aggro",
-      "card" : "Voldaren Epicure"
-    }, {
-      "file" : "25-orzhov-aggro.txt",
-      "name" : "Orzhov Aggro",
-      "card" : "Lembas"
+      "file" : "25-hot-dogs.txt",
+      "name" : "Hot Dogs",
+      "card" : "Festival Crasher"
     } ]
   }, {
     "id" : "pioneer",
@@ -526,311 +526,303 @@
     "decks" : [ {
       "file" : "01-izzet-control.txt",
       "name" : "Izzet Control",
-      "card" : "Riverglide Pathway"
+      "card" : "Anthropological Mission"
     }, {
       "file" : "02-the-rock-golgari-control.txt",
       "name" : "The Rock Golgari Control",
-      "card" : "Badgermole Cub"
+      "card" : "Blooming Marsh"
     }, {
-      "file" : "03-red-deck-wins.txt",
-      "name" : "Red Deck Wins",
-      "card" : "Burst Lightning"
+      "file" : "03-selesnya-aggro.txt",
+      "name" : "Selesnya Aggro",
+      "card" : "Collected Company"
     }, {
-      "file" : "04-uw-control.txt",
-      "name" : "Uw Control",
-      "card" : "Temporary Lockdown"
-    }, {
-      "file" : "05-lotus-field.txt",
+      "file" : "04-lotus-field.txt",
       "name" : "Lotus Field",
       "card" : "Arboreal Grazer"
     }, {
-      "file" : "06-ur-aggro.txt",
-      "name" : "Ur Aggro",
-      "card" : "Sleight of Hand"
+      "file" : "05-red-deck-wins.txt",
+      "name" : "Red Deck Wins",
+      "card" : "Emberheart Challenger"
     }, {
-      "file" : "07-selesnya-aggro.txt",
-      "name" : "Selesnya Aggro",
+      "file" : "06-jeskai-control.txt",
+      "name" : "Jeskai Control",
+      "card" : "Combustion Technique"
+    }, {
+      "file" : "07-dimir-control.txt",
+      "name" : "Dimir Control",
+      "card" : "Thoughtseize"
+    }, {
+      "file" : "08-ur-aggro.txt",
+      "name" : "Ur Aggro",
+      "card" : "Academic Dispute"
+    }, {
+      "file" : "09-jund.txt",
+      "name" : "Jund",
+      "card" : "Shambling Ghast"
+    }, {
+      "file" : "10-uw-control.txt",
+      "name" : "Uw Control",
+      "card" : "March of Otherworldly Light"
+    }, {
+      "file" : "11-greasefang-parhelion.txt",
+      "name" : "Greasefang Parhelion",
+      "card" : "Concealed Courtyard"
+    }, {
+      "file" : "12-devotion-to-green.txt",
+      "name" : "Devotion To Green",
+      "card" : "Elvish Mystic"
+    }, {
+      "file" : "13-weenie-white.txt",
+      "name" : "Weenie White",
+      "card" : "Adeline, Resplendent Cathar"
+    }, {
+      "file" : "14-dimir-aggro.txt",
+      "name" : "Dimir Aggro",
+      "card" : "Kaito, Bane of Nightmares"
+    }, {
+      "file" : "15-boros-aggro.txt",
+      "name" : "Boros Aggro",
       "card" : "Colossus Hammer"
     }, {
-      "file" : "08-greasefang-parhelion.txt",
-      "name" : "Greasefang Parhelion",
-      "card" : "Fleeting Spirit"
+      "file" : "16-mono-black-control.txt",
+      "name" : "Mono Black Control",
+      "card" : "Fatal Push"
     }, {
-      "file" : "09-creativity.txt",
+      "file" : "17-creativity.txt",
       "name" : "Creativity",
-      "card" : "Fable of the Mirror-Breaker"
+      "card" : "Fiery Impulse"
     }, {
-      "file" : "10-devotion-to-green.txt",
-      "name" : "Devotion To Green",
-      "card" : "Badgermole Cub"
-    }, {
-      "file" : "11-jund.txt",
-      "name" : "Jund",
-      "card" : "Greedy Freebooter"
-    }, {
-      "file" : "12-jeskai-control.txt",
-      "name" : "Jeskai Control",
-      "card" : "Gran-Gran"
-    }, {
-      "file" : "13-boros-aggro.txt",
-      "name" : "Boros Aggro",
-      "card" : "Voyager Glidecar"
-    }, {
-      "file" : "14-weenie-white.txt",
-      "name" : "Weenie White",
-      "card" : "Mox Amber"
-    }, {
-      "file" : "15-azorius-tempo-spirit-aggro.txt",
-      "name" : "Azorius Tempo Spirit Aggro",
-      "card" : "Seachrome Coast"
-    }, {
-      "file" : "16-5c-legends-aggro.txt",
+      "file" : "18-5c-legends-aggro.txt",
       "name" : "5c Legends Aggro",
       "card" : "Rona, Herald of Invasion"
     }, {
-      "file" : "17-dimir-aggro.txt",
-      "name" : "Dimir Aggro",
-      "card" : "Floodpits Drowner"
+      "file" : "19-rakdos-sacrifice.txt",
+      "name" : "Rakdos Sacrifice",
+      "card" : "Mayhem Devil"
     }, {
-      "file" : "18-dimir-control.txt",
-      "name" : "Dimir Control",
-      "card" : "Sleight of Hand"
+      "file" : "20-golgari-aggro.txt",
+      "name" : "Golgari Aggro",
+      "card" : "Overgrown Tomb"
     }, {
-      "file" : "19-mono-black-control.txt",
-      "name" : "Mono Black Control",
-      "card" : "Thoughtseize"
-    }, {
-      "file" : "20-niv-mizzet-reborn.txt",
+      "file" : "21-niv-mizzet-reborn.txt",
       "name" : "Niv Mizzet Reborn",
       "card" : "Sylvan Caryatid"
     }, {
-      "file" : "21-gruul-aggro.txt",
-      "name" : "Gruul Aggro",
-      "card" : "Karplusan Forest"
+      "file" : "22-boros-control.txt",
+      "name" : "Boros Control",
+      "card" : "Field of Ruin"
     }, {
-      "file" : "22-arclight-phoenix.txt",
-      "name" : "Arclight Phoenix",
-      "card" : "Arclight Phoenix"
-    }, {
-      "file" : "23-rakdos-sacrifice.txt",
-      "name" : "Rakdos Sacrifice",
-      "card" : "Cauldron Familiar"
-    }, {
-      "file" : "24-humans.txt",
-      "name" : "Humans",
-      "card" : "Brightclimb Pathway"
-    }, {
-      "file" : "25-green-ramp.txt",
-      "name" : "Green Ramp",
-      "card" : "Nature's Rhythm"
+      "file" : "23-archfiend-alteration.txt",
+      "name" : "Archfiend Alteration",
+      "card" : "Archfiend of the Dross"
     } ]
   }, {
     "id" : "premodern",
     "name" : "Premodern",
     "decks" : [ {
-      "file" : "01-enchantress.txt",
-      "name" : "Enchantress",
-      "card" : "Argothian Enchantress"
-    }, {
-      "file" : "02-stiflenought.txt",
+      "file" : "01-stiflenought.txt",
       "name" : "Stiflenought",
       "card" : "Phyrexian Dreadnought"
     }, {
-      "file" : "03-mono-black-aggro.txt",
-      "name" : "Mono Black Aggro",
-      "card" : "Withered Wretch"
-    }, {
-      "file" : "04-terrageddon.txt",
-      "name" : "Terrageddon",
-      "card" : "Basking Rootwalla"
-    }, {
-      "file" : "05-goblins.txt",
-      "name" : "Goblins",
-      "card" : "Goblin Lackey"
-    }, {
-      "file" : "06-sligh-rdw.txt",
+      "file" : "02-sligh-rdw.txt",
       "name" : "Sligh Rdw",
-      "card" : "Seal of Fire"
+      "card" : "Bloodstained Mire"
     }, {
-      "file" : "07-replenish.txt",
+      "file" : "03-goblins.txt",
+      "name" : "Goblins",
+      "card" : "Gempalm Incinerator"
+    }, {
+      "file" : "04-mono-black-aggro.txt",
+      "name" : "Mono Black Aggro",
+      "card" : "Hypnotic Specter"
+    }, {
+      "file" : "05-terrageddon.txt",
+      "name" : "Terrageddon",
+      "card" : "Terravore"
+    }, {
+      "file" : "06-enchantress.txt",
+      "name" : "Enchantress",
+      "card" : "Argothian Enchantress"
+    }, {
+      "file" : "07-landstill-uw-control.txt",
+      "name" : "Landstill Uw Control",
+      "card" : "Counterspell"
+    }, {
+      "file" : "08-oath-of-druids.txt",
+      "name" : "Oath Of Druids",
+      "card" : "Terravore"
+    }, {
+      "file" : "09-replenish.txt",
       "name" : "Replenish",
       "card" : "Swords to Plowshares"
     }, {
-      "file" : "08-bw-control.txt",
-      "name" : "Bw Control",
-      "card" : "Exalted Angel"
-    }, {
-      "file" : "09-landstill-uw-control.txt",
-      "name" : "Landstill Uw Control",
-      "card" : "Adarkar Wastes"
-    }, {
-      "file" : "10-the-rock.txt",
-      "name" : "The Rock",
-      "card" : "Ravenous Baloth"
-    }, {
-      "file" : "11-elves.txt",
+      "file" : "10-elves.txt",
       "name" : "Elves",
-      "card" : "Llanowar Elves"
+      "card" : "Fyndhorn Elves"
     }, {
-      "file" : "12-madness-threshold.txt",
+      "file" : "11-madness-threshold.txt",
       "name" : "Madness Threshold",
       "card" : "Basking Rootwalla"
     }, {
+      "file" : "12-bw-control.txt",
+      "name" : "Bw Control",
+      "card" : "Exalted Angel"
+    }, {
       "file" : "13-survival.txt",
       "name" : "Survival",
-      "card" : "Duress"
+      "card" : "Birds of Paradise"
     }, {
-      "file" : "14-oath-of-druids.txt",
-      "name" : "Oath Of Druids",
-      "card" : "Windswept Heath"
-    }, {
-      "file" : "15-white-weenie.txt",
-      "name" : "White Weenie",
-      "card" : "Swords to Plowshares"
-    }, {
-      "file" : "16-rg-aggro.txt",
-      "name" : "Rg Aggro",
-      "card" : "Incinerate"
-    }, {
-      "file" : "17-psychatog.txt",
-      "name" : "Psychatog",
-      "card" : "Psychatog"
-    }, {
-      "file" : "18-mono-black-control.txt",
+      "file" : "14-mono-black-control.txt",
       "name" : "Mono Black Control",
-      "card" : "Nether Spirit"
+      "card" : "Ravenous Rats"
     }, {
-      "file" : "19-grow.txt",
-      "name" : "Grow",
-      "card" : "Flooded Strand"
+      "file" : "15-the-rock.txt",
+      "name" : "The Rock",
+      "card" : "Ravenous Baloth"
     }, {
-      "file" : "20-stasis.txt",
-      "name" : "Stasis",
-      "card" : "Chain of Vapor"
-    }, {
-      "file" : "21-full-english-breakfast.txt",
+      "file" : "16-full-english-breakfast.txt",
       "name" : "Full English Breakfast",
       "card" : "Hermit Druid"
     }, {
-      "file" : "22-mono-red-control.txt",
+      "file" : "17-psychatog.txt",
+      "name" : "Psychatog",
+      "card" : "Counterspell"
+    }, {
+      "file" : "18-stasis.txt",
+      "name" : "Stasis",
+      "card" : "Chain of Vapor"
+    }, {
+      "file" : "19-mono-blue-storm.txt",
+      "name" : "Mono Blue Storm",
+      "card" : "Cloud of Faeries"
+    }, {
+      "file" : "20-rg-aggro.txt",
+      "name" : "Rg Aggro",
+      "card" : "Basking Rootwalla"
+    }, {
+      "file" : "21-white-weenie.txt",
+      "name" : "White Weenie",
+      "card" : "City of Brass"
+    }, {
+      "file" : "22-mono-white-control.txt",
+      "name" : "Mono White Control",
+      "card" : "Swords to Plowshares"
+    }, {
+      "file" : "23-mono-red-control.txt",
       "name" : "Mono Red Control",
-      "card" : "Mogg Fanatic"
+      "card" : "Avalanche Riders"
     }, {
-      "file" : "23-reanimator.txt",
+      "file" : "24-reanimator.txt",
       "name" : "Reanimator",
-      "card" : "Putrid Imp"
+      "card" : "Akroma, Angel of Wrath"
     }, {
-      "file" : "24-zombie-infestation-aggro.txt",
-      "name" : "Zombie Infestation Aggro",
-      "card" : "Ertai's Familiar"
-    }, {
-      "file" : "25-tinker-fling.txt",
-      "name" : "Tinker Fling",
-      "card" : "Phyrexian Devourer"
+      "file" : "25-grow.txt",
+      "name" : "Grow",
+      "card" : "Meddling Mage"
     } ]
   }, {
     "id" : "standard",
     "name" : "Standard",
     "decks" : [ {
-      "file" : "01-selesnya-aggro.txt",
-      "name" : "Selesnya Aggro",
-      "card" : "Ambitious Augmenter"
+      "file" : "01-4-5c-control.txt",
+      "name" : "4 5c Control",
+      "card" : "Great Hall of the Biblioplex"
     }, {
       "file" : "02-dimir-control.txt",
       "name" : "Dimir Control",
       "card" : "Deceit"
     }, {
-      "file" : "03-boros-aggro.txt",
-      "name" : "Boros Aggro",
-      "card" : "Sage of the Skies"
+      "file" : "03-selesnya-aggro.txt",
+      "name" : "Selesnya Aggro",
+      "card" : "Ambitious Augmenter"
     }, {
-      "file" : "04-dimir-aggro.txt",
-      "name" : "Dimir Aggro",
-      "card" : "Enduring Curiosity"
+      "file" : "04-azorius-aggro.txt",
+      "name" : "Azorius Aggro",
+      "card" : "Daydream"
     }, {
-      "file" : "05-uw-control.txt",
-      "name" : "Uw Control",
-      "card" : "Get Lost"
-    }, {
-      "file" : "06-jund-aggro.txt",
+      "file" : "05-jund-aggro.txt",
       "name" : "Jund Aggro",
       "card" : "Greedy Freebooter"
     }, {
-      "file" : "07-azorius-aggro.txt",
-      "name" : "Azorius Aggro",
-      "card" : "Steamcore Scholar"
+      "file" : "06-uw-control.txt",
+      "name" : "Uw Control",
+      "card" : "Deserted Beach"
     }, {
-      "file" : "08-izzet-control.txt",
+      "file" : "07-izzet-control.txt",
       "name" : "Izzet Control",
-      "card" : "Anthropological Mission"
+      "card" : "Burst Lightning"
+    }, {
+      "file" : "08-dimir-aggro.txt",
+      "name" : "Dimir Aggro",
+      "card" : "Spyglass Siren"
     }, {
       "file" : "09-mono-green-aggro.txt",
       "name" : "Mono Green Aggro",
-      "card" : "Carnivorous Cultivator"
+      "card" : "Earthbender Ascension"
     }, {
-      "file" : "10-ur-aggro.txt",
+      "file" : "10-boros-aggro.txt",
+      "name" : "Boros Aggro",
+      "card" : "Lavaspur Boots"
+    }, {
+      "file" : "11-ur-aggro.txt",
       "name" : "Ur Aggro",
-      "card" : "Elusive Otter"
-    }, {
-      "file" : "11-4-5c-control.txt",
-      "name" : "4 5c Control",
-      "card" : "Great Hall of the Biblioplex"
+      "card" : "Callous Sell-Sword"
     }, {
       "file" : "12-orzhov-aggro.txt",
       "name" : "Orzhov Aggro",
-      "card" : "Godless Shrine"
+      "card" : "Haliya, Guided by Light"
     }, {
-      "file" : "13-rakdos-aggro.txt",
-      "name" : "Rakdos Aggro",
-      "card" : "Dark Matter Manipulator"
-    }, {
-      "file" : "14-reanimator.txt",
+      "file" : "13-reanimator.txt",
       "name" : "Reanimator",
-      "card" : "Superior Spider-Man"
+      "card" : "Gloomlake Verge"
     }, {
-      "file" : "15-omniscience-combo.txt",
-      "name" : "Omniscience Combo",
-      "card" : "Kona, Rescue Beastie"
+      "file" : "14-jeskai-control.txt",
+      "name" : "Jeskai Control",
+      "card" : "Jeskai Revelation"
     }, {
-      "file" : "16-mardu-aggro.txt",
+      "file" : "15-rakdos-aggro.txt",
+      "name" : "Rakdos Aggro",
+      "card" : "Blazemire Verge"
+    }, {
+      "file" : "16-temur-aggro.txt",
+      "name" : "Temur Aggro",
+      "card" : "Botanical Sanctum"
+    }, {
+      "file" : "17-red-deck-wins.txt",
+      "name" : "Red Deck Wins",
+      "card" : "Burst Lightning"
+    }, {
+      "file" : "18-mardu-aggro.txt",
       "name" : "Mardu Aggro",
-      "card" : "Hardened Academic"
+      "card" : "Cool but Rude"
     }, {
-      "file" : "17-golgari-control.txt",
+      "file" : "19-gruul-aggro.txt",
+      "name" : "Gruul Aggro",
+      "card" : "Break Out"
+    }, {
+      "file" : "20-golgari-control.txt",
       "name" : "Golgari Control",
       "card" : "Wastewood Verge"
-    }, {
-      "file" : "18-esper-aggro.txt",
-      "name" : "Esper Aggro",
-      "card" : "Concealed Courtyard"
-    }, {
-      "file" : "19-temur-aggro.txt",
-      "name" : "Temur Aggro",
-      "card" : "Interdimensional Web Watch"
-    }, {
-      "file" : "20-red-deck-wins.txt",
-      "name" : "Red Deck Wins",
-      "card" : "Master of Barbs"
     }, {
       "file" : "21-mono-black-aggro.txt",
       "name" : "Mono Black Aggro",
       "card" : "Sunset Saboteur"
     }, {
-      "file" : "22-jeskai-control.txt",
-      "name" : "Jeskai Control",
-      "card" : "Repurposing Bay"
-    }, {
-      "file" : "23-abzan-aggro.txt",
-      "name" : "Abzan Aggro",
-      "card" : "Ajani Resolute"
-    }, {
-      "file" : "24-grixis-aggro.txt",
+      "file" : "22-grixis-aggro.txt",
       "name" : "Grixis Aggro",
-      "card" : "Requiting Hex"
+      "card" : "Blood Crypt"
     }, {
-      "file" : "25-sultai-control.txt",
-      "name" : "Sultai Control",
-      "card" : "Rakshasa's Bargain"
+      "file" : "23-mono-blue-control.txt",
+      "name" : "Mono Blue Control",
+      "card" : "Opt"
+    }, {
+      "file" : "24-grixis-control.txt",
+      "name" : "Grixis Control",
+      "card" : "Rewrite Regrets"
+    }, {
+      "file" : "25-temur-control.txt",
+      "name" : "Temur Control",
+      "card" : "Fabled Passage"
     } ]
   }, {
     "id" : "vintage",
@@ -838,103 +830,103 @@
     "decks" : [ {
       "file" : "01-esper-control.txt",
       "name" : "Esper Control",
-      "card" : "Force of Will"
+      "card" : "Psychic Frog"
     }, {
       "file" : "02-mud.txt",
       "name" : "Mud",
       "card" : "Glaring Fleshraker"
     }, {
-      "file" : "03-coveted-jewel.txt",
-      "name" : "Coveted Jewel",
-      "card" : "Ancient Tomb"
-    }, {
-      "file" : "04-paradoxical-outcome.txt",
+      "file" : "03-paradoxical-outcome.txt",
       "name" : "Paradoxical Outcome",
-      "card" : "Stock Up"
+      "card" : "Thundertrap Trainer"
     }, {
-      "file" : "05-dimir-control.txt",
-      "name" : "Dimir Control",
-      "card" : "Wasteland"
+      "file" : "04-coveted-jewel.txt",
+      "name" : "Coveted Jewel",
+      "card" : "Phyrexian Metamorph"
     }, {
-      "file" : "06-hatebear.txt",
+      "file" : "05-hatebear.txt",
       "name" : "Hatebear",
       "card" : "Anointed Peacekeeper"
     }, {
-      "file" : "07-bazaar-aggro.txt",
-      "name" : "Bazaar Aggro",
-      "card" : "Vengevine"
+      "file" : "06-dimir-control.txt",
+      "name" : "Dimir Control",
+      "card" : "Orcish Bowmasters"
     }, {
-      "file" : "08-oath-of-druids.txt",
+      "file" : "07-oath-of-druids.txt",
       "name" : "Oath Of Druids",
-      "card" : "Wasteland"
+      "card" : "Atraxa, Grand Unifier"
     }, {
-      "file" : "09-underworld-breach.txt",
+      "file" : "08-underworld-breach.txt",
       "name" : "Underworld Breach",
-      "card" : "Force of Will"
+      "card" : "Thundertrap Trainer"
     }, {
-      "file" : "10-dredge.txt",
-      "name" : "Dredge",
-      "card" : "Hollow One"
+      "file" : "09-bazaar-aggro.txt",
+      "name" : "Bazaar Aggro",
+      "card" : "Basking Rootwalla"
     }, {
-      "file" : "11-doomsday.txt",
-      "name" : "Doomsday",
-      "card" : "Doomsday"
-    }, {
-      "file" : "12-gifts-control.txt",
+      "file" : "10-gifts-control.txt",
       "name" : "Gifts Control",
       "card" : "Force of Will"
     }, {
+      "file" : "11-dredge.txt",
+      "name" : "Dredge",
+      "card" : "Golgari Thug"
+    }, {
+      "file" : "12-doomsday.txt",
+      "name" : "Doomsday",
+      "card" : "Street Wraith"
+    }, {
       "file" : "13-bug-midrange.txt",
       "name" : "Bug Midrange",
-      "card" : "Wasteland"
+      "card" : "Flow State"
     }, {
       "file" : "14-uw-control.txt",
       "name" : "Uw Control",
       "card" : "Stock Up"
     }, {
-      "file" : "15-grixis-control.txt",
-      "name" : "Grixis Control",
-      "card" : "Flow State"
-    }, {
-      "file" : "16-landless-spy.txt",
-      "name" : "Landless Spy",
-      "card" : "Agadeem's Awakening"
-    }, {
-      "file" : "17-jeskai-xerox.txt",
-      "name" : "Jeskai Xerox",
-      "card" : "Flow State"
-    }, {
-      "file" : "18-storm.txt",
+      "file" : "15-storm.txt",
       "name" : "Storm",
-      "card" : "Ponder"
+      "card" : "Dark Ritual"
+    }, {
+      "file" : "16-grixis-control.txt",
+      "name" : "Grixis Control",
+      "card" : "Force of Will"
+    }, {
+      "file" : "17-landless-spy.txt",
+      "name" : "Landless Spy",
+      "card" : "Balustrade Spy"
+    }, {
+      "file" : "18-mono-black-aggro.txt",
+      "name" : "Mono Black Aggro",
+      "card" : "Dark Ritual"
     }, {
       "file" : "19-eldrazi-aggro.txt",
       "name" : "Eldrazi Aggro",
       "card" : "Elvish Spirit Guide"
     }, {
-      "file" : "20-bug-control.txt",
+      "file" : "20-jeskai-xerox.txt",
+      "name" : "Jeskai Xerox",
+      "card" : "Flow State"
+    }, {
+      "file" : "21-bug-control.txt",
       "name" : "Bug Control",
       "card" : "Force of Will"
     }, {
-      "file" : "21-phyrexian-dreadnought.txt",
+      "file" : "22-phyrexian-dreadnought.txt",
       "name" : "Phyrexian Dreadnought",
-      "card" : "City of Traitors"
+      "card" : "Doorkeeper Thrull"
     }, {
-      "file" : "22-ur-aggro.txt",
+      "file" : "23-ur-aggro.txt",
       "name" : "Ur Aggro",
       "card" : "Volcanic Island"
     }, {
-      "file" : "23-azorius-tempo.txt",
+      "file" : "24-azorius-tempo.txt",
       "name" : "Azorius Tempo",
       "card" : "Force of Will"
     }, {
-      "file" : "24-painter.txt",
+      "file" : "25-painter.txt",
       "name" : "Painter",
       "card" : "Ancient Tomb"
-    }, {
-      "file" : "25-planeswalker-control.txt",
-      "name" : "Planeswalker Control",
-      "card" : "Force of Will"
     } ]
   } ]
 }
