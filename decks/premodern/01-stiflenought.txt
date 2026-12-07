@@ -1,33 +1,24 @@
-1 Reflecting Pool
-2 Plains
 4 Phyrexian Dreadnought
-2 Mountain
-4 Lightning Angel
-4 Lightning Bolt
-4 Impulse
-2 Fling
-2 Gemstone Mine
-2 Flooded Strand
-2 Fact or Fiction
-2 Phyrexian Furnace
-2 Exalted Angel
-4 Disenchant
-4 City of Brass
-1 Battlefield Forge
-2 Adarkar Wastes
-2 Shivan Reef
+1 Powder Keg
+1 Chain of Vapor
+4 Counterspell
+2 Daze
+2 Flash of Insight
+4 Foil
+4 Gush
+2 Impulse
+1 Misdirection
+4 Opt
+1 Peek
 4 Stifle
-4 Swords to Plowshares
-2 Island
-4 Meddling Mage
+1 Thwart
+4 Vision Charm
+4 Portent
+17 Island
 
-2 Tormod's Crypt
-1 Red Elemental Blast
-2 Pyroclasm
-1 Pyroblast
-1 Hydroblast
-1 Blue Elemental Blast
-2 Rejuvenation Chamber
-2 Teferi's Response
-2 Annul
-1 Warmth
+1 Chain of Vapor
+3 Annul
+2 Back to Basics
+2 Brain Freeze
+3 Essence Flare
+4 Hydroblast

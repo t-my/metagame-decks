@@ -1,0 +1,34 @@
+4 Boggart Trawler
+4 Dauthi Voidwalker
+4 Grief
+4 Orcish Bowmasters
+3 Barrowgoyf
+3 Troll of Khazad-dum
+1 Mai, Scornful Striker
+1 Lotus Petal
+1 Null Rod
+1 Vexing Bauble
+4 Dark Ritual
+3 Fatal Push
+1 Demonic Consultation
+1 Fell the Profane
+4 Reanimate
+4 Thoughtseize
+1 Demonic Tutor
+1 Vraska's Final Mercy
+1 Necropotence
+5 Swamp
+4 Wasteland
+1 Bloodstained Mire
+1 Marsh Flats
+1 Polluted Delta
+1 Strip Mine
+1 Verdant Catacombs
+
+2 Mai, Scornful Striker
+2 Null Rod
+1 Fatal Push
+4 Leyline of the Void
+2 End of the Hunt
+2 Grafdigger's Cage
+2 Long Goodbye

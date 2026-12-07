@@ -1,32 +1,35 @@
-1 Prismatic Ending
-1 Consign to Memory
-4 Daze
-4 Ponder
+1 Wrath of the Skies
+2 Teferi, Time Raveler
+3 Daze
+4 Force of Will
 4 Swords to Plowshares
+4 Ponder
 4 Stifle
 4 Brainstorm
-4 Force of Will
-1 Snapcaster Mage
-1 Murktide Regent
+2 Murktide Regent
+4 Quantum Riddler
 4 Tamiyo, Inquisitive Student
 4 Phelia, Exuberant Shepherd
-4 Quantum Riddler
 1 Scalding Tarn
-1 Mystic Sanctuary
+1 Polluted Delta
+1 Misty Rainforest
 1 Meticulous Archive
 1 Karakas
 1 Plains
-2 Polluted Delta
+1 Island
+1 Mystic Sanctuary
 2 Tundra
-3 Island
+2 Snow-Covered Island
 4 Wasteland
 4 Flooded Strand
 
-2 Spell Snare
-2 Winter Moon
-1 Celestial Purge
-2 Force of Negation
-3 Lavinia, Azorius Renegade
-2 Surgical Extraction
-2 Wrath of the Skies
-1 Prismatic Ending
+1 Lavinia, Azorius Renegade
+1 Surgical Extraction
+2 Celestial Purge
+2 Consign to Memory
+2 Prismatic Ending
+1 Triumph of Saint Katherine
+2 Hydroblast
+2 Containment Priest
+1 Null Rod
+1 Wrath of the Skies

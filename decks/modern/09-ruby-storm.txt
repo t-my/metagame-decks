@@ -1,34 +1,33 @@
 4 Pyretic Ritual
-2 Arid Mesa
-4 Manamorphose
+4 Mountain
 3 Wrenn's Resolve
 1 Elegant Parlor
-3 Past in Flames
+1 Sacred Foundry
+4 Desperate Ritual
 2 Artist's Talent
-2 Wish
+1 Gemstone Caverns
 1 Sunbaked Canyon
 2 Valakut Awakening
 4 Ruby Medallion
+2 Wish
 4 Ral, Monsoon Mage
-1 Gemstone Caverns
-4 Desperate Ritual
+1 Grapeshot
+3 Past in Flames
 3 Scalding Tarn
 4 Hex Magic
-1 Sacred Foundry
-2 Bloodstained Mire
-2 Wooded Foothills
+4 Manamorphose
+3 Bloodstained Mire
+2 Arid Mesa
 2 Twinned Vision
-3 Reckless Impulse
-5 Mountain
+1 Steam Vents
 1 Raucous Theater
+3 Reckless Impulse
 
+1 Grapeshot
 1 Past in Flames
-1 Surgical Extraction
+2 Wear/Tear
+1 Untimely Malfunction
+4 Prismatic Ending
+4 Orim's Chant
 1 Empty the Warrens
-4 Wear/Tear
-1 Prismatic Ending
-2 Orim's Chant
-2 Grapeshot
-1 Meltdown
-1 Mine Collapse
-1 Silence
+1 Surgical Extraction

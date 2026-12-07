@@ -1,33 +1,35 @@
-3 Pinnacle Starcage
-1 Dovin's Veto
-4 March of Otherworldly Light
-3 Change the Equation
-3 Get Lost
-4 No More Lies
-4 Consult the Star Charts
-3 Supreme Verdict
-1 Farewell
-1 Teferi, Hero of Dominaria
-3 The Wandering Emperor
-3 The Theorist, Jace Beleren
-2 Plains
-2 Island
-4 Hallowed Fountain
+4 Floodfarm Verge
+4 Meticulous Archive
 4 Hengegate Pathway
+4 Hallowed Fountain
+2 Island
+2 Plains
+2 Petrified Hamlet
+1 Fountainport
+1 Otawara, Soaring City
+1 Farewell
+1 Sunfall
+2 Dovin's Veto
+2 Change the Equation
+2 Get Lost
+2 Supreme Verdict
+2 Pinnacle Starcage
+2 Stock Up
+3 The Wandering Emperor
+3 Spell Snare
+3 March of Otherworldly Light
+3 No More Lies
+3 The Theorist, Jace Beleren
+4 Consult the Star Charts
+1 Castle Ardenvale
 1 Hall of Storm Giants
 1 Eiganjo, Seat of the Empire
-1 Otawara, Soaring City
-4 Meticulous Archive
-1 Fountainport
-4 Floodfarm Verge
-2 Petrified Hamlet
-1 Theorist's Sanctum
 
-1 Spell Snare
-2 Annul
-3 Rest in Peace
-2 Mystical Dispute
-1 Hullbreaker Horror
-2 High Noon
-2 Beza, the Bounding Spring
 2 Precise Redaction
+2 Rest in Peace
+2 Aether Gust
+2 Mystical Dispute
+1 Test of Talents
+1 Hullbreaker Horror
+3 High Noon
+2 Beza, the Bounding Spring

@@ -1,32 +1,34 @@
-1 Wild Ride
-1 Artist's Talent
-3 Boomerang Basics
-3 Fiery Impulse
-3 Mox Amber
-4 Anthropological Mission
-4 Flow State
-4 Sleight of Hand
-4 Stormchaser's Talent
-4 Consider
-4 Academic Dispute
-4 Vivi Ornitier
-1 Otawara, Soaring City
-2 Riverpyre Verge
-2 Shivan Reef
-4 Island
-4 Spirebluff Canal
-4 Riverglide Pathway
-4 Steam Vents
-
-1 Spell Pierce
-1 Improvisation Capstone
-2 Fire Magic
-1 Firebending Lesson
-1 Get Out
 1 Iroh's Demonstration
-1 It'll Quench Ya!
-2 Mystical Dispute
-1 Octopus Form
-2 Fresh Start
-1 Waterbending Lesson
+1 Temporal Trespass
+3 Pop Quiz
+3 Combustion Technique
+3 Accumulate Wisdom
+4 Divide by Zero
+4 Firebending Lesson
+4 It'll Quench Ya!
+4 Tablet of Discovery
+4 Abandon Attachments
+3 Thor, God of Thunder
+4 Gran-Gran
+1 Mountain
+1 Riverpyre Verge
+2 Spirebluff Canal
+3 Thornspire Verge
+3 Island
+4 Steam Vents
+4 Willowrush Verge
+4 Riverglide Pathway
+
+1 True Ancestry
+1 Flashfreeze
+1 Ashiok, Dream Render
 1 Boomerang Basics
+1 Aang's Journey
+1 Anger of the Gods
+1 Improvisation Capstone
+2 Mystical Dispute
+2 Origin of Metalbending
+1 Sokka's Haiku
+1 Iroh's Demonstration
+1 Combustion Technique
+1 Accumulate Wisdom

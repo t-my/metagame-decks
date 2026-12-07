@@ -1,0 +1,26 @@
+4 Goblin Lackey
+2 Siege-Gang Commander
+4 Goblin Warchief
+4 Goblin Matron
+4 Goblin Ringleader
+4 Goblin Piledriver
+1 Goblin Sharpshooter
+1 Goblin Tinkerer
+2 Gempalm Incinerator
+3 Skirk Prospector
+3 Mogg Fanatic
+1 Goblin King
+1 Goblin Pyromancer
+3 Food Chain
+2 Rishadan Port
+4 Karplusan Forest
+4 Wooded Foothills
+1 Forest
+10 Mountain
+2 Wasteland
+
+4 Tormod's Crypt
+4 Naturalize
+2 Pyrokinesis
+4 Red Elemental Blast
+1 Anarchy
