@@ -1,0 +1,30 @@
+8 Swamp
+4 Verdant Catacombs
+2 Polluted Delta
+2 Bloodstained Mire
+1 The Unicomplex
+1 Underground Mortuary
+4 Boggart Trawler
+4 Salt Vampire
+4 Orcish Bowmasters
+3 Sheoldred, the Apocalypse
+2 Graveyard Trespasser
+1 Khan, Vengeful Heart
+4 Fatal Push
+4 Soul Spike
+4 Thoughtseize
+4 Necrodominance
+3 March of Wretched Sorrow
+2 Force of Despair
+2 Fell the Profane
+1 Inquisition of Kozilek
+
+1 Force of Despair
+1 Inquisition of Kozilek
+1 Professor Dellian Fel
+3 Break the Ice
+2 Damping Sphere
+3 Dauthi Voidwalker
+1 Requiting Hex
+1 Surgical Extraction
+2 Culling Ritual

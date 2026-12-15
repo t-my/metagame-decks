@@ -1,39 +1,37 @@
-1 Emeritus of Ideation
-1 Thor, God of Thunder
-4 Tablet of Discovery
-2 Spell Snare
-1 Get Lost
-3 No More Lies
-3 Inevitable Defeat
-4 Jeskai Revelation
-2 Fire Magic
-2 Consult the Star Charts
-2 Sear
-1 Flashback
 4 Stock Up
-1 Together as One
-1 Plains
-1 Island
-2 Hallowed Fountain
-1 Godless Shrine
-1 Sacred Foundry
-4 Steam Vents
-2 Shattered Sanctum
-4 Sundown Pass
-3 Gloomlake Verge
-1 Sunbillow Verge
-1 Cori Mountain Monastery
-1 Mistrise Village
+2 Consult the Star Charts
+2 Steam Vents
+2 Fire Magic
+2 Twinned Vision
+2 Flashback
 4 Great Hall of the Biblioplex
-3 Day of Judgment
-
-1 Spell Snare
-1 Get Lost
-1 Fire Magic
-2 Negate
-2 Flashfreeze
-1 Outrageous Robbery
-1 Anzrag's Rampage
-3 Beza, the Bounding Spring
+4 Inevitable Defeat
+2 Shattered Sanctum
+2 Sacred Foundry
+1 Mistrise Village
+3 Riverpyre Verge
+1 Swamp
+1 Sear
+1 Hallowed Fountain
+2 Shoot the Sheriff
+1 Starting Town
+4 Jeskai Revelation
 2 Strategic Betrayal
-1 Day of Judgment
+4 Blood Crypt
+4 Tablet of Discovery
+2 Together as One
+3 Bleachbone Verge
+1 Plains
+2 Watery Grave
+2 Deadly Cover-Up
+
+1 Fire Magic
+1 Strategic Betrayal
+2 Flashfreeze
+2 Duress
+1 Day of Black Sun
+2 Thor, God of Thunder
+2 Torpor Orb
+2 Georgiou, Terran Emperor
+1 Terminal Criticism
+1 Negate

@@ -1,31 +1,35 @@
-4 Wastewood Verge
-4 Restless Cottage
-4 Deathcap Glade
-4 Swamp
-4 Overgrown Tomb
-3 Forest
-1 Ba Sing Se
-4 Vraska, the Cutting Glare
-4 Simulacrum Shaper
-4 Environmental Scientist
-3 Mosswood Dreadknight
-1 Emeritus of Abundance
-4 Witherbloom Charm
+1 Strategic Betrayal
 1 Shoot the Sheriff
-1 Bitter Triumph
-1 Garruk, Veiled Butcher
-1 Garruk, Curse Breaker
+1 Mazemind Tome
 1 Maelstrom Pulse
-2 Deadly Cover-Up
-3 Requiting Hex
-3 Duress
+2 Requiting Hex
+2 Bitter Triumph
+2 Witherbloom Charm
+2 Vraska's Final Mercy
+2 Garruk, Veiled Butcher
 3 Professor Dellian Fel
+3 Deadly Cover-Up
+4 Way of the Paradox
+2 Emeritus of Abundance
+3 Environmental Scientist
+3 Salt Vampire
+3 Mosswood Dreadknight
+1 Petrified Hamlet
+1 Wastewood Verge
+2 Deathcap Glade
+2 Ba Sing Se
+2 Multiversal Passage
+2 Demolition Field
+2 Forest
+3 Restless Cottage
+4 Overgrown Tomb
+6 Swamp
 
-1 Ancient Vendetta
-2 Test of Courage
-2 Outrageous Robbery
-2 Ghost Vacuum
-2 Day of Black Sun
-4 Terminal Criticism
-1 Requiting Hex
-1 Duress
+1 Vicious Rivalry
+3 Duress
+1 Day of Black Sun
+1 Heritage Reclamation
+2 Torpor Orb
+3 Qarsi Revenant
+2 Ancient Vendetta
+2 Strategic Betrayal

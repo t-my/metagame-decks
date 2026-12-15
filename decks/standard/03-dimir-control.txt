@@ -1,32 +1,25 @@
-2 Deadly Cover-Up
-4 Gloomlake Verge
-4 Superior Spider-Man
-2 Theorix Charm
-3 Seasoned Cryomancer
-3 Restless Reef
-5 Swamp
-4 Watery Grave
-2 Bitter Triumph
-2 Undercity Sewers
-2 Cavern of Souls
-2 Vraska's Final Mercy
-3 Requiting Hex
-2 Overlord of the Balemurk
-3 The Theorist, Jace Beleren
-1 The Unicomplex
-2 Three Steps Ahead
+2 The Soul Stone
+4 Bitter Triumph
+4 Requiting Hex
+4 The Theorist, Jace Beleren
+3 Wan Shi Tong, Librarian
 3 Uldaros Theorix
-4 Shipwreck Marsh
-3 Duress
+4 Qarsi Revenant
+4 Superior Spider-Man
 4 Deceit
+4 Overlord of the Balemurk
+2 Cavern of Souls
+2 Shipwreck Marsh
+4 Watery Grave
+4 Gloomlake Verge
+4 Island
+4 Swamp
+4 Restless Reef
 
-1 Requiting Hex
-1 Duress
-2 Ghost Vacuum
-2 Strategic Betrayal
-1 Disdainful Stroke
-2 Flashfreeze
-1 Black Cat, Cunning Thief
-2 Qarsi Revenant
-1 Georgiou, Terran Emperor
 2 Day of Black Sun
+2 Strategic Betrayal
+2 Ghost Vacuum
+2 Deadly Cover-Up
+2 Engineered Explosives
+2 Flashfreeze
+3 Duress
