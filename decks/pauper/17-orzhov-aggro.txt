@@ -1,29 +1,33 @@
-4 Kor Skyfisher
-1 Okiba-Gang Shinobi
-4 Novice Inspector
-4 Refurbished Familiar
-4 Glint Hawk
-3 Thraben Inspector
-2 Giant's Boulder
-4 Lembas
-2 Tithing Blade
-1 Grim Bauble
+4 Ancient Den
+1 Bojuka Bog
 4 Dispatch
-4 Cast Down
-1 Suffocating Fumes
-2 Omen of the Dead
-2 Vault of Whispers
-2 Ancient Den
-2 Swamp
+4 Glint Hawk
 4 Goldmire Bridge
-3 Orzhov Basilica
+4 Kor Skyfisher
+4 Lembas
+3 Novice Inspector
+2 Oroku Saki, Shredder Rising
+2 Orzhov Basilica
 3 Plains
-2 Bojuka Bog
-2 Kabira Crossroads
+4 Refurbished Familiar
+3 Thraben Charm
+3 Thraben Inspector
+2 Tithing Blade
+3 Vault of Whispers
+1 Suffocating Fumes
+2 Temporal Intervention
+3 Pattern Buffer Preservation
+1 Mukotai Ambusher
+1 Kabira Crossroads
+1 Omen of the Dead
+1 Swamp
 
-2 Thraben Charm
-3 Relic of Progenitus
-4 Dust to Dust
-3 Dawnbringer Cleric
-2 Arms of Hadar
-1 Revoke Existence
+1 Thraben Charm
+2 Suffocating Fumes
+1 Temporal Intervention
+2 Mukotai Ambusher
+3 Dust to Dust
+2 Relic of Progenitus
+1 Standard Bearer
+2 Evil Presence
+1 Return to Dust

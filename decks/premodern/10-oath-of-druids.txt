@@ -1,0 +1,25 @@
+1 Circle of Protection: Red
+2 Naturalize
+3 Thermokarst
+3 Sylvan Library
+4 Sphere of Resistance
+4 Swords to Plowshares
+4 Winter's Grasp
+4 Mox Diamond
+4 Oath of Druids
+4 Terravore
+1 Plains
+3 Forest
+4 Brushland
+4 Mishra's Factory
+4 Rishadan Port
+4 Treetop Village
+4 Wasteland
+4 Windswept Heath
+
+3 Call of the Herd
+1 Warmth
+2 Cursed Totem
+3 Hail Storm
+4 Glowrider
+2 Naturalize

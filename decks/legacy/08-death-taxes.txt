@@ -1,0 +1,43 @@
+4 Polluted Delta
+4 Marsh Flats
+4 Flooded Strand
+3 Tundra
+3 Karakas
+3 Wasteland
+2 Scrubland
+1 Swamp
+1 Island
+1 Plains
+1 Underground Sea
+1 Meticulous Archive
+1 Undercity Sewers
+4 Overlord of the Balemurk
+4 Orcish Bowmasters
+4 Phelia, Exuberant Shepherd
+1 Prismatic Ending
+3 Teferi, Time Raveler
+4 Swords to Plowshares
+4 Thoughtseize
+4 Force of Will
+4 Brainstorm
+1 Glasspool Mimic
+1 Witch Enchanter
+1 Boggart Trawler
+1 Spellseeker
+1 Lavinia, Azorius Renegade
+1 Baleful Strix
+1 Skyclave Apparition
+1 Meddling Mage
+2 Recruiter of the Guard
+3 Tamiyo, Inquisitive Student
+3 Quantum Riddler
+3 Solitude
+
+1 Containment Priest
+2 Force of Negation
+2 Consign to Memory
+2 Erode
+1 Yorion, Sky Nomad
+3 Wrath of the Skies
+1 Faerie Macabre
+3 Meddling Mage

@@ -16,11 +16,10 @@
 1 Mox Ruby
 1 Mox Sapphire
 1 Mystic Forge
-4 Sensei's Divining Top
 4 Scrawling Crawler
 2 Mox Opal
-1 Mana Vault
 4 Tezzeret, Cruel Captain
+1 Mana Vault
 1 The Fantasticar
 1 Mana Crypt
 1 Time Vault
@@ -28,6 +27,7 @@
 4 Ancient Tomb
 1 Urza's Saga
 1 Vexing Bauble
+4 Sensei's Divining Top
 
 2 Wurmcoil Engine
 1 Mycosynth Lattice

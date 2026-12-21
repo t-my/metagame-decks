@@ -1,31 +1,32 @@
-4 Street Wraith
-1 Troll of Khazad-dum
-4 Nethergoyf
-4 Detective's Phoenix
-4 Fear of Missing Out
-4 Moonshadow
-4 Dark Matter Manipulator
-4 Mishra's Bauble
-1 Nihil Spellbomb
+2 Force of Despair
+2 March of Wretched Sorrow
 2 Fatal Push
-4 Lightning Bolt
+4 Gonti's Machinations
+4 Necrodominance
 4 Thoughtseize
-2 Kaito, Bane of Nightmares
-2 Swamp
-3 Blood Crypt
-1 Watery Grave
-4 Bloodstained Mire
-4 Polluted Delta
-2 Marsh Flats
-1 Raucous Theater
-1 Undercity Sewers
+4 Soul Spike
+4 Lightning Bolt
+1 Graveyard Trespasser
+1 Mai, Scornful Striker
+4 Boggart Trawler
+4 Iridescent Vinelasher
+4 Sorin of House Markov
+1 Mount Doom
+2 Raucous Theater
+2 Verdant Catacombs
+2 Blood Crypt
+2 Castle Locthwain
+3 Marsh Flats
+3 Bloodstained Mire
+5 Swamp
 
-2 Fatal Push
-1 Liliana of the Veil
-1 Ob Nixilis, the Adversary
-2 Glistening Deluge
-3 Consign to Memory
-1 Vexing Bauble
-1 End of the Hunt
-3 Leyline of the Void
-1 Meltdown
+1 Rakdos Charm
+3 Hidetsugu Consumes All
+3 Break the Ice
+1 Ashiok, Dream Render
+2 Dauthi Voidwalker
+1 Surgical Extraction
+1 Untimely Malfunction
+1 Force of Despair
+1 Graveyard Trespasser
+1 Mai, Scornful Striker

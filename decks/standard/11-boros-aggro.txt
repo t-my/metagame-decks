@@ -1,34 +1,32 @@
-1 The Legend of Roku
 1 Spectacular Tactics
+1 The Legend of Roku
 2 Erode
-4 Burst Lightning
-1 Hexing Squelcher
+4 The Naked Time
 1 Dragonhawk, Fate's Tempest
-3 Voice of Victory
+2 Hexing Squelcher
+2 Voice of Victory
 3 Smaug the Magnificent
 4 Clarion Conqueror
-4 Sarkhan, Dragon Ascendant
 4 Magmatic Hellkite
-4 Nova Hellkite
 4 Momo, Friendly Flier
-1 Mountain
-1 Sundown Pass
-2 Multiversal Passage
+4 Nova Hellkite
+4 Sarkhan, Dragon Ascendant
+1 Inspiring Vantage
 2 Plains
-3 Cavern of Souls
+3 Mountain
 3 Maelstrom of the Spirit Dragon
-4 Inspiring Vantage
-4 Sunbillow Verge
+3 Cavern of Souls
 4 Sacred Foundry
+4 Sunbillow Verge
+4 Multiversal Passage
 
-1 Desolation of Smaug
-1 Authority of the Consuls
-2 Seam Rip
-1 Boros Charm
-2 High Noon
-1 Bilbo's Gambit
-1 Dawn's Truce
 1 Settle the Wreckage
-1 Split Up
+1 Authority of the Consuls
+1 Boros Charm
+2 Burst Lightning
+1 Dawn's Truce
+1 Desolation of Smaug
+2 Doorkeeper Thrull
 2 Get Lost
 2 Rest in Peace
+2 Seam Rip

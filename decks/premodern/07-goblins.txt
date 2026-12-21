@@ -1,0 +1,33 @@
+2 Gempalm Incinerator
+1 Goblin Goon
+4 Goblin Lackey
+4 Goblin Matron
+4 Goblin Piledriver
+4 Goblin Ringleader
+1 Goblin Sharpshooter
+1 Goblin Tinkerer
+4 Goblin Warchief
+3 Mogg Fanatic
+2 Siege-Gang Commander
+2 Skirk Prospector
+2 Smother
+3 Cabal Therapy
+4 Bloodstained Mire
+2 City of Brass
+5 Mountain
+4 Rishadan Port
+1 Shadowblood Ridge
+4 Sulfurous Springs
+2 Swamp
+2 Wasteland
+
+1 Diabolic Edict
+3 Dralnu's Crusade
+3 Gloom
+1 Meltdown
+1 Mogg Salvage
+1 Perish
+1 Pyroblast
+1 Pyrokinesis
+1 Red Elemental Blast
+2 Tormod's Crypt

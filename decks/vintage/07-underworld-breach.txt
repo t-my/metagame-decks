@@ -1,52 +1,53 @@
-3 Volcanic Island
-4 Bilbo, Thief in the Night
-1 Underground Sea
-2 Tundra
-1 Tolarian Academy
-1 Time Walk
-2 Flow State
-2 Swords to Plowshares
-1 Sol Ring
-1 Scalding Tarn
-1 Pyroblast
-1 Hexing Squelcher
-2 Prismatic Ending
-1 Polluted Delta
-1 Soul-Guide Lantern
-1 Mox Sapphire
-1 Mox Ruby
-1 Meticulous Archive
-1 Pithing Needle
-1 Mox Pearl
-1 Mox Jet
 1 Mox Emerald
-1 Merchant Scroll
-1 Mental Misstep
-1 Mana Crypt
-1 Lotus Petal
-2 Lorien Revealed
-1 Gitaxian Probe
-1 Gifts Ungiven
-4 Force of Will
-4 Stock Up
-2 Force of Negation
-1 Flooded Strand
-1 Demonic Tutor
-1 Brain Freeze
+1 Mox Jet
+1 Mox Pearl
+1 Mox Ruby
+1 Mox Sapphire
 1 Black Lotus
-2 Underworld Breach
-1 Urza's Saga
-1 Vexing Bauble
+1 Lotus Petal
+1 Mana Crypt
+1 Sol Ring
 1 Ancestral Recall
-2 Misty Rainforest
-
-2 Swords to Plowshares
-2 Pyroblast
-1 Hexing Squelcher
+1 Time Walk
+1 Gitaxian Probe
+1 Mental Misstep
+2 Underworld Breach
+1 Brain Freeze
+1 Vexing Bauble
+1 Demonic Tutor
+2 Tundra
+2 Bilbo, Thief in the Night
+3 Lorien Revealed
+1 Mindbreak Trap
 1 Pithing Needle
-1 Force of Negation
-3 Hullbreacher
+2 Flow State
+2 Force of Negation
+1 Tolarian Academy
+1 Urza's Saga
+1 Underground Sea
+1 Prismatic Ending
+4 Force of Will
+1 Scalding Tarn
+1 Misty Rainforest
+2 Polluted Delta
+1 Flooded Strand
+1 Merchant Scroll
+2 Gifts Ungiven
+1 Hexing Squelcher
+1 Dress Down
+1 Pyroblast
+2 Swords to Plowshares
+4 Stock Up
+1 Meticulous Archive
+3 Volcanic Island
+
+1 Pithing Needle
+3 Pyroblast
+2 Swords to Plowshares
+2 Nihil Spellbomb
 1 Lurrus of the Dream-Den
-1 Red Elemental Blast
+1 Containment Priest
 1 Suplex
-2 Containment Priest
+1 Rushing River
+2 Consign to Memory
+1 Seal of Cleansing

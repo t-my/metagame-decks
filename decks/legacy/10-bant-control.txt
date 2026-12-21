@@ -1,0 +1,33 @@
+1 Spell Snare
+1 Erode
+2 Prismatic Ending
+2 Force of Negation
+2 Wrath of the Skies
+4 Ponder
+4 Brainstorm
+4 Up the Beanstalk
+4 Force of Will
+4 Swords to Plowshares
+4 Murktide Regent
+4 Quantum Riddler
+4 Tamiyo, Inquisitive Student
+1 Plains
+1 Karakas
+1 Meticulous Archive
+1 Hedge Maze
+1 Savannah
+1 Windswept Heath
+2 Island
+2 Tundra
+2 Tropical Island
+4 Flooded Strand
+4 Misty Rainforest
+
+3 Containment Priest
+2 Sanctifier en-Vec
+2 Narset, Parter of Veils
+2 Lavinia, Azorius Renegade
+2 Consign to Memory
+2 Erode
+1 Force of Negation
+1 Wrath of the Skies
