@@ -1,30 +1,30 @@
-4 Momo, Friendly Flier
-4 Quantum Riddler
+4 Steamcore Scholar
+1 Nurturing Pixie
 4 Sage of the Skies
 4 Starfield Shepherd
-4 Steamcore Scholar
+4 Quantum Riddler
+4 Momo, Friendly Flier
+2 The Wondrous Wasp
 1 Guiding Hydra
-1 Nurturing Pixie
-1 The Wondrous Wasp
 4 Springleaf Drum
 2 Erode
 4 Daydream
-3 Practiced Offense
-2 Seam Rip
-1 The Theorist, Jace Beleren
-8 Plains
-4 Floodfarm Verge
-4 Hallowed Fountain
-3 Gleaming Bastion
-1 Abandoned Air Temple
+4 Practiced Offense
+1 Seam Rip
+6 Plains
 1 Island
+4 Hallowed Fountain
+4 Floodfarm Verge
+2 Multiversal Passage
+1 Abandoned Air Temple
+3 Gleaming Bastion
 
-2 Seam Rip
-1 The Theorist, Jace Beleren
-2 Clarion Conqueror
-2 Flashfreeze
-2 Pyrrhic Strike
+3 Seam Rip
 2 Spell Pierce
+1 Disdainful Stroke
+2 Rest in Peace
+1 Requisition Raid
+1 The Wandering Rescuer
+2 Clarion Conqueror
 2 Spider-Sense
-1 Curious Farm Animals
-1 Settle the Wreckage
+1 Sphinx of False Conclusions

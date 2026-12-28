@@ -1,6 +1,7 @@
 4 Adeline, Resplendent Cathar
-9 Plains
+2 Arachne, Psionic Weaver
 2 Basri, Tomorrow's Champion
+9 Plains
 2 Brutal Cathar
 4 Mutavault
 4 Coppercoat Vanguard
@@ -14,7 +15,6 @@
 1 Recruitment Officer
 1 Shefet Dunes
 4 Thalia's Lieutenant
-2 Arachne, Psionic Weaver
 1 The Queen of Dale
 3 Zack Fair
 4 Thalia, Guardian of Thraben
@@ -23,6 +23,6 @@
 2 Aven Interrupter
 3 Rest in Peace
 1 Get Lost
-2 Loran of the Third Path
+2 Clarion Conqueror
 3 Seam Rip
 3 Wedding Announcement

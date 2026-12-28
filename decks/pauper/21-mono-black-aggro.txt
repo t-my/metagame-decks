@@ -1,24 +1,25 @@
-4 Bloodthrone Vampire
-4 Carrion Feeder
-4 Infestation Sage
-4 Mortician Beetle
-4 Nested Shambler
-4 Nezumi Linkbreaker
-4 Shambling Ghast
-1 Accursed Marauder
-4 Village Rites
-3 Supernatural Stamina
-2 Snuff Out
-2 Rite of Consumption
-2 Unearth
-2 Sadistic Glee
-16 Swamp
-
-4 Mesmeric Fiend
-2 Drown in Sorrow
+4 Cuombajj Witches
+4 Gray Merchant of Asphodel
+4 Troll of Khazad-dum
+4 Chittering Rats
+3 Thorn of the Black Rose
 2 Faerie Macabre
-2 Sylvok Lifestaff
-2 Tragic Slip
-1 Nihil Spellbomb
-1 Spinning Darkness
-1 Vampiric Link
+2 Tithing Blade
+3 Cast Down
+4 Defile
+2 Snuff Out
+4 Sign in Blood
+3 Duress
+2 Pestilence
+2 Witch's Cottage
+2 Bojuka Bog
+15 Swamp
+
+1 Faerie Macabre
+2 Unexpected Fangs
+2 Extract a Confession
+2 Crypt Incursion
+2 Trespasser's Curse
+1 Crypt Rats
+3 Wrench Mind
+2 Drown in Sorrow

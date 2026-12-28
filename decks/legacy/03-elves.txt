@@ -1,34 +1,34 @@
-3 Allosaurus Shepherd
-1 Alpha Deathclaw
-1 Atraxa, Grand Unifier
-4 Badgermole Cub
-2 Bayou
-1 Boseiju, Who Endures
-1 Collector Ouphe
-1 Craterhoof Behemoth
-2 Dryad Arbor
-2 Elvish Mystic
-1 Endurance
-2 Forest
-3 Formidable Speaker
-2 Fyndhorn Elves
-4 Gaea's Cradle
-4 Green Sun's Zenith
-2 Llanowar Elves
-4 Natural Order
 3 Once Upon a Time
-4 Quirion Ranger
+4 Green Sun's Zenith
+4 Natural Order
 1 Temur Sabertooth
-3 Verdant Catacombs
 1 Vibrance
-3 Windswept Heath
+1 Craterhoof Behemoth
+1 Collector Ouphe
+1 Alpha Deathclaw
+2 Elvish Mystic
+2 Fyndhorn Elves
+2 Allosaurus Shepherd
+3 Llanowar Elves
 3 Wirewood Symbiote
-2 Wooded Foothills
+4 Badgermole Cub
+4 Quirion Ranger
+4 Formidable Speaker
+1 Wooded Foothills
+2 Boseiju, Who Endures
+2 Verdant Catacombs
+2 Windswept Heath
+2 Bayou
+2 Dryad Arbor
+2 Misty Rainforest
+3 Forest
+4 Gaea's Cradle
 
-2 Choke
-2 Disruptor Flute
-2 Force of Vigor
 4 Leyline of the Void
-1 Progenitus
-1 Reclamation Sage
 3 Snuff Out
+2 Disruptor Flute
+1 Reclamation Sage
+1 Grist, the Hunger Tide
+1 Progenitus
+2 Force of Vigor
+1 Karakas

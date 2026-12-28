@@ -1,0 +1,27 @@
+10 Island
+2 Swamp
+3 Underground River
+4 Gush
+4 Accumulated Knowledge
+4 Foil
+4 Portent
+4 Polluted Delta
+4 Psychatog
+3 Opt
+2 Sickening Dreams
+4 Impulse
+4 Duress
+1 Chain of Vapor
+4 Counterspell
+2 Diabolic Edict
+1 Deep Analysis
+
+2 Annul
+3 Hydroblast
+2 Tsabo's Web
+2 Powder Keg
+2 Engineered Plague
+1 Smother
+1 Legacy's Allure
+1 Vendetta
+1 Brain Freeze

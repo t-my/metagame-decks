@@ -1,55 +1,50 @@
-3 Volcanic Island
-2 Tundra
-1 Underground Sea
-1 Tolarian Academy
-1 Urza's Saga
-1 Meticulous Archive
-1 Island
-1 Scalding Tarn
-1 Flooded Strand
-1 Polluted Delta
-1 Misty Rainforest
-4 Force of Will
-4 Stock Up
-3 Lorien Revealed
-3 Mana Drain
-2 Flow State
-2 Underworld Breach
-2 Gifts Ungiven
-2 Mindbreak Trap
 2 Flusterstorm
+1 Ancestral Recall
+1 Black Lotus
+1 Urza's Saga
 1 Brainstorm
-1 Time Walk
-1 Mox Pearl
-1 Mox Emerald
+1 Chain of Vapor
+1 Demonic Tutor
+1 Dig Through Time
+1 Undercity Sewers
+1 Flow State
 1 Force of Negation
-1 Swords to Plowshares
-1 Merchant Scroll
+4 Stock Up
+4 Force of Will
+4 Gifts Ungiven
+4 Lorien Revealed
+1 Polluted Delta
+1 Gitaxian Probe
+1 Sol Ring
+2 Mana Drain
+1 Mental Misstep
+1 Abrade
+2 Mindbreak Trap
+1 Scalding Tarn
+1 Mox Emerald
 1 Mox Jet
+1 Mox Pearl
 1 Mox Ruby
 1 Mox Sapphire
-1 Sol Ring
-1 Mental Misstep
-1 Prismatic Ending
-1 Gitaxian Probe
-1 Dig Through Time
-1 Pyroblast
+1 Tolarian Academy
+1 Misty Rainforest
 1 Mana Crypt
+1 Merchant Scroll
+1 Time Walk
+2 Flooded Strand
+1 Island
+2 Underground Sea
+3 Underworld Breach
 1 Brain Freeze
-1 Black Lotus
-1 Ancestral Recall
-1 Demonic Tutor
-1 Chain of Vapor
+3 Volcanic Island
 
-2 Swords to Plowshares
 1 Commandeer
-1 Containment Priest
-2 Consign to Memory
-1 The Tabernacle at Pendrell Vale
-1 Red Elemental Blast
-1 Pithing Needle
+4 Consign to Memory
 1 Lurrus of the Dream-Den
-1 Soul-Guide Lantern
-1 Overencumbered
-2 Null Rod
-1 Prismatic Ending
+1 Red Elemental Blast
+1 The Tabernacle at Pendrell Vale
+1 Shenanigans
+3 Soul-Guide Lantern
+1 Pyroblast
+1 Unable to Scream
+1 Psychic Frog

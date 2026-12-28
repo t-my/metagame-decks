@@ -1,0 +1,28 @@
+4 Island
+4 Flooded Strand
+4 Polluted Delta
+4 Field of Ruin
+3 Watery Grave
+3 Undercity Sewers
+1 Swamp
+1 Scalding Tarn
+4 Orcish Bowmasters
+4 Subtlety
+4 Wan Shi Tong, Librarian
+2 Snapcaster Mage
+4 Consult the Star Charts
+4 Fatal Push
+4 Counterspell
+4 Spell Snare
+3 Sheoldred's Edict
+1 Cling to Dust
+1 Spell Pierce
+1 Logic Knot
+
+1 Engineered Explosives
+2 Damnation
+2 Requiting Hex
+2 Break the Ice
+3 Mystical Dispute
+3 Consign to Memory
+2 Ghost Vacuum

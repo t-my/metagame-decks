@@ -1,0 +1,36 @@
+1 Scalding Tarn
+4 Polluted Delta
+1 Misty Rainforest
+2 Lotus Petal
+2 Edge of Autumn
+1 Flooded Strand
+4 Doomsday
+3 Daze
+4 Dark Ritual
+4 Ponder
+1 Cavern of Souls
+2 Street Wraith
+4 Brainstorm
+1 Undercity Sewers
+4 Underground Sea
+1 Island
+1 Lion's Eye Diamond
+1 Consider
+3 Thoughtseize
+4 Force of Will
+2 Thassa's Oracle
+3 Flow State
+2 Personal Tutor
+1 Night's Whisper
+1 Swamp
+1 Verdant Catacombs
+1 Duress
+1 Cabal Ritual
+
+2 Force of Negation
+1 Jace, Wielder of Mysteries
+2 Murktide Regent
+3 Fatal Push
+1 Voice of Victory
+4 Leyline of the Void
+2 Flusterstorm

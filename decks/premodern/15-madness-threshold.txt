@@ -1,0 +1,23 @@
+10 Island
+6 Forest
+4 Yavimaya Coast
+4 Basking Rootwalla
+4 Wild Mongrel
+4 Arrogant Wurm
+3 Aquamoeba
+2 Wonder
+2 Waterfront Bouncer
+4 Careful Study
+4 Daze
+3 Circular Logic
+3 Frantic Search
+3 Call of the Herd
+2 Deep Analysis
+1 Intuition
+1 Foil
+
+4 Blue Elemental Blast
+3 Naturalize
+3 Annul
+3 Tormod's Crypt
+2 Envelop

@@ -1,24 +1,26 @@
-4 Nether Spirit
+3 Nether Spirit
+1 Cursed Scroll
+2 Jeweled Amulet
+3 Mox Diamond
+1 Phyrexian Furnace
 3 Powder Keg
-2 Phyrexian Furnace
-3 Cursed Scroll
-2 Skeletal Scrying
-2 Smother
-4 Cabal Therapy
-4 Duress
+3 Smokestack
+4 Sphere of Resistance
+4 Tangle Wire
 3 Innocent Blood
-1 Sickening Dreams
-4 Contamination
-4 Zombie Infestation
-14 Swamp
-2 Wasteland
+4 Pox
+4 Rancid Earth
+2 Dust Bowl
 4 Mishra's Factory
 4 Rishadan Port
+14 Snow-Covered Swamp
+1 Spawning Pool
 
-1 Powder Keg
-2 Phyrexian Furnace
-1 Sickening Dreams
-4 Dystopia
-1 Tormod's Crypt
-4 Engineered Plague
-2 Gloom
+1 Phyrexian Furnace
+1 Innocent Blood
+2 Cursed Totem
+3 Dystopia
+3 Engineered Plague
+3 Gloom
+1 Plaguebearer
+1 Rejuvenation Chamber

@@ -1,49 +1,53 @@
-1 Mox Pearl
-1 Mox Ruby
-1 Mox Sapphire
-1 Mox Jet
-1 Mox Emerald
-1 Gitaxian Probe
-1 Ancestral Recall
-1 Black Lotus
 1 Mental Misstep
-1 Time Walk
-1 Consign to Memory
-1 Brainstorm
-1 Wrath of the Skies
+1 Mana Vault
+1 Spell Pierce
+1 Swords to Plowshares
+1 Ancestral Recall
+1 Mox Sapphire
+1 Lotus Petal
+1 Gitaxian Probe
+1 Manifold Key
+1 Portable Hole
+1 Mox Opal
+1 Oust
+1 Sewer-veillance Cam
 1 Vexing Bauble
 1 Sol Ring
-1 Karn, the Great Creator
-3 Flow State
-3 Force of Negation
+1 Mana Crypt
+1 Null Rod
+1 Time Walk
+1 Black Lotus
+1 Mox Emerald
+1 Mox Ruby
+1 Soul-Guide Lantern
+1 Time Vault
+1 Mox Pearl
+1 Mox Jet
+2 Force of Negation
 3 Lorien Revealed
-3 Swords to Plowshares
-4 Stock Up
+3 Flow State
 4 Force of Will
-1 Snapcaster Mage
-1 Lavinia, Azorius Renegade
-2 Council of Reeds
-4 Quantum Riddler
-1 Polluted Delta
-1 Misty Rainforest
-1 Scalding Tarn
+4 Stock Up
+2 Oswald Fiddlebender
+3 Bilbo, Thief in the Night
+1 Tolarian Academy
 1 Strip Mine
-1 Flooded Strand
-1 Urza's Saga
 1 Island
 1 Meticulous Archive
+1 Urza's Saga
+2 Wasteland
+3 Flooded Strand
 4 Tundra
-4 Wasteland
 
-2 Soul-Guide Lantern
-1 Erode
-1 Grafdigger's Cage
-2 Flusterstorm
-1 Overencumbered
-1 The Tabernacle at Pendrell Vale
-2 Null Rod
-1 Stony Silence
+1 Flusterstorm
+2 Containment Priest
+1 Seal of Cleansing
+1 Balance
+1 Lurrus of the Dream-Den
 1 Pithing Needle
-1 Consign to Memory
-1 Wrath of the Skies
-1 Swords to Plowshares
+1 Plains
+2 Consign to Memory
+2 Swords to Plowshares
+1 Portable Hole
+1 Null Rod
+1 Soul-Guide Lantern

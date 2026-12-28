@@ -1,0 +1,35 @@
+2 Griselbrand
+3 Solitude
+4 Fallaji Archaeologist
+4 Atraxa, Grand Unifier
+4 Psychic Frog
+1 Superior Spider-Man
+1 Spell Snare
+4 Goryo's Vengeance
+4 Ephemerate
+2 Force of Negation
+2 Faithful Mending
+1 Consign to Memory
+4 Thoughtseize
+3 Prismatic Ending
+1 Plains
+1 Island
+1 Swamp
+1 Breeding Pool
+1 Hallowed Fountain
+1 Godless Shrine
+1 Watery Grave
+4 Flooded Strand
+4 Polluted Delta
+3 Marsh Flats
+1 Meticulous Archive
+1 Shadowy Backstreet
+1 Undercity Sewers
+
+3 Consign to Memory
+1 Fatal Push
+1 Nihil Spellbomb
+3 Mystical Dispute
+3 High Noon
+2 Wrath of the Skies
+2 Vexing Bauble

@@ -1,23 +1,21 @@
 4 Akroma, Angel of Wrath
-1 Animate Dead
-4 Cabal Therapy
-4 Careful Study
-4 City of Brass
-4 Dark Ritual
-4 Exhume
-4 Gemstone Mine
-2 Life/Death
-4 Lotus Petal
-2 Petradon
-4 Phantom Nishoba
 4 Putrid Imp
+4 Spirit of the Night
+4 Rorix Bladewing
+4 Lotus Petal
+4 Dark Ritual
+2 Funeral Charm
+4 Cabal Therapy
+4 Exhume
+4 Life/Death
 4 Reanimate
-2 Rorix Bladewing
-3 Sickening Dreams
-4 Underground River
-2 Undiscovered Paradise
+2 Unmask
+12 Swamp
+4 Llanowar Wastes
 
-4 Oath of Druids
-4 Multani, Maro-Sorcerer
-4 Duress
+2 Funeral Charm
+3 Strength of Lunacy
+4 Phantom Nishoba
 3 Crumble
+1 Snuff Out
+2 Ihsan's Shade
